@@ -1,0 +1,24 @@
+# Корневой .gitignore
+
+# Solana / Anchor
+contract/target/
+contract/.anchor/
+contract/node_modules/
+
+# Backend secrets — НИКОГДА не коммитить!
+backend/admin-keypair.json
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# AI agent
+ai/__pycache__/
+ai/.env
+ai/venv/
+
+# OS
+.DS_Store
+Thumbs.db

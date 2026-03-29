@@ -1,0 +1,10 @@
+# Secrets
+admin-keypair.json
+.env
+
+# Dependencies
+node_modules/
+dist/
+
+# Logs
+*.log
